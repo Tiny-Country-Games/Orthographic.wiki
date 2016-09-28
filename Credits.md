@@ -38,8 +38,10 @@
 
 ### Special Thanks
 * Emily Lewis
-* KADOKAWA
+* Gary Reinstein
 * Kirk Scott
 * Mark Sheinberg
+* GitHub, Inc
+* KADOKAWA
 * Nintendo of America
 * SumRndmDde
