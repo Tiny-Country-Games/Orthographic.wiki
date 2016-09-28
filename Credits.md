@@ -30,6 +30,7 @@
 * Alexander Frantzides
 * Alessandro Guarseti
 * Charli Hanna-Baker
+* Anthony Moore
 * Federico Rodriguez
 * Liliana Rivas
 * Cristina Rodriguez Rivas
